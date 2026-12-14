@@ -1,0 +1,5 @@
+greedy reference: 10.5
+state=coarse gamma=0.97: reward     -0.3  served 12.46
+state=coarse gamma=0.995: reward      7.9  served 12.85
+state=rich   gamma=0.97: reward   -256.0  served  0.00
+state=rich   gamma=0.995: reward    -80.4  served  8.38

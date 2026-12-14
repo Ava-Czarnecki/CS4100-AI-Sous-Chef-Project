@@ -1,0 +1,82 @@
+{
+  "easy": {
+    "weights": {
+      "w_serve": 5.07,
+      "w_cook": 4.55,
+      "w_prep": 2.52,
+      "w_wash": 1.04,
+      "w_urgency": 5.11,
+      "w_wash_blocked": 3.24
+    },
+    "tuned_score": 310.4940613556404,
+    "default_weights": {
+      "w_serve": 3.0,
+      "w_cook": 2.0,
+      "w_prep": 1.0,
+      "w_wash": 0.5,
+      "w_urgency": 4.0,
+      "w_wash_blocked": 3.0
+    },
+    "default_score": 309.3410114946475
+  },
+  "medium": {
+    "weights": {
+      "w_serve": 5.07,
+      "w_cook": 4.55,
+      "w_prep": 2.52,
+      "w_wash": 1.04,
+      "w_urgency": 5.11,
+      "w_wash_blocked": 3.24
+    },
+    "tuned_score": 407.37386803710865,
+    "default_weights": {
+      "w_serve": 3.0,
+      "w_cook": 2.0,
+      "w_prep": 1.0,
+      "w_wash": 0.5,
+      "w_urgency": 4.0,
+      "w_wash_blocked": 3.0
+    },
+    "default_score": 404.01397017378594
+  },
+  "rush": {
+    "weights": {
+      "w_serve": 1.98,
+      "w_cook": 5.81,
+      "w_prep": 5.55,
+      "w_wash": 2.34,
+      "w_urgency": 7.2,
+      "w_wash_blocked": 5.45
+    },
+    "tuned_score": 324.8320852360907,
+    "default_weights": {
+      "w_serve": 3.0,
+      "w_cook": 2.0,
+      "w_prep": 1.0,
+      "w_wash": 0.5,
+      "w_urgency": 4.0,
+      "w_wash_blocked": 3.0
+    },
+    "default_score": 305.6911757922078
+  },
+  "hard": {
+    "weights": {
+      "w_serve": 5.7,
+      "w_cook": 3.48,
+      "w_prep": 2.7,
+      "w_wash": 2.64,
+      "w_urgency": 9.96,
+      "w_wash_blocked": 7.34
+    },
+    "tuned_score": 7.420447581584124,
+    "default_weights": {
+      "w_serve": 3.0,
+      "w_cook": 2.0,
+      "w_prep": 1.0,
+      "w_wash": 0.5,
+      "w_urgency": 4.0,
+      "w_wash_blocked": 3.0
+    },
+    "default_score": 7.352332116835248
+  }
+}

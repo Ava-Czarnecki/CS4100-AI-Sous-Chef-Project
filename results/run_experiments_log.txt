@@ -1,0 +1,298 @@
+
+=== level: easy (arrival_prob=0.08) ===
+training Q-learning ...
+  [q-learning] ep   500  avg reward (last 500) =   225.3  eps=0.98  |Q|=337
+  [q-learning] ep  1000  avg reward (last 500) =   227.0  eps=0.96  |Q|=367
+  [q-learning] ep  1500  avg reward (last 500) =   229.3  eps=0.94  |Q|=385
+  [q-learning] ep  2000  avg reward (last 500) =   232.5  eps=0.92  |Q|=402
+  [q-learning] ep  2500  avg reward (last 500) =   233.2  eps=0.90  |Q|=405
+  [q-learning] ep  3000  avg reward (last 500) =   242.1  eps=0.88  |Q|=411
+  [q-learning] ep  3500  avg reward (last 500) =   246.4  eps=0.85  |Q|=415
+  [q-learning] ep  4000  avg reward (last 500) =   249.0  eps=0.83  |Q|=423
+  [q-learning] ep  4500  avg reward (last 500) =   247.2  eps=0.81  |Q|=430
+  [q-learning] ep  5000  avg reward (last 500) =   250.2  eps=0.79  |Q|=436
+  [q-learning] ep  5500  avg reward (last 500) =   251.5  eps=0.77  |Q|=438
+  [q-learning] ep  6000  avg reward (last 500) =   256.4  eps=0.75  |Q|=444
+  [q-learning] ep  6500  avg reward (last 500) =   256.6  eps=0.73  |Q|=447
+  [q-learning] ep  7000  avg reward (last 500) =   261.1  eps=0.71  |Q|=447
+  [q-learning] ep  7500  avg reward (last 500) =   259.4  eps=0.69  |Q|=448
+  [q-learning] ep  8000  avg reward (last 500) =   265.3  eps=0.67  |Q|=451
+  [q-learning] ep  8500  avg reward (last 500) =   262.9  eps=0.65  |Q|=452
+  [q-learning] ep  9000  avg reward (last 500) =   268.1  eps=0.63  |Q|=456
+  [q-learning] ep  9500  avg reward (last 500) =   271.2  eps=0.60  |Q|=457
+  [q-learning] ep 10000  avg reward (last 500) =   272.3  eps=0.58  |Q|=459
+  [q-learning] ep 10500  avg reward (last 500) =   271.5  eps=0.56  |Q|=462
+  [q-learning] ep 11000  avg reward (last 500) =   274.3  eps=0.54  |Q|=462
+  [q-learning] ep 11500  avg reward (last 500) =   279.2  eps=0.52  |Q|=462
+  [q-learning] ep 12000  avg reward (last 500) =   278.3  eps=0.50  |Q|=463
+  [q-learning] ep 12500  avg reward (last 500) =   280.3  eps=0.48  |Q|=464
+  [q-learning] ep 13000  avg reward (last 500) =   281.1  eps=0.46  |Q|=466
+  [q-learning] ep 13500  avg reward (last 500) =   279.9  eps=0.44  |Q|=468
+  [q-learning] ep 14000  avg reward (last 500) =   289.9  eps=0.42  |Q|=468
+  [q-learning] ep 14500  avg reward (last 500) =   282.8  eps=0.40  |Q|=468
+  [q-learning] ep 15000  avg reward (last 500) =   285.3  eps=0.38  |Q|=468
+  [q-learning] ep 15500  avg reward (last 500) =   288.7  eps=0.35  |Q|=468
+  [q-learning] ep 16000  avg reward (last 500) =   291.8  eps=0.33  |Q|=468
+  [q-learning] ep 16500  avg reward (last 500) =   287.3  eps=0.31  |Q|=468
+  [q-learning] ep 17000  avg reward (last 500) =   290.0  eps=0.29  |Q|=469
+  [q-learning] ep 17500  avg reward (last 500) =   294.5  eps=0.27  |Q|=469
+  [q-learning] ep 18000  avg reward (last 500) =   293.7  eps=0.25  |Q|=469
+  [q-learning] ep 18500  avg reward (last 500) =   294.5  eps=0.23  |Q|=470
+  [q-learning] ep 19000  avg reward (last 500) =   298.4  eps=0.21  |Q|=470
+  [q-learning] ep 19500  avg reward (last 500) =   294.7  eps=0.19  |Q|=470
+  [q-learning] ep 20000  avg reward (last 500) =   294.3  eps=0.17  |Q|=471
+  [q-learning] ep 20500  avg reward (last 500) =   296.1  eps=0.15  |Q|=471
+  [q-learning] ep 21000  avg reward (last 500) =   301.0  eps=0.13  |Q|=471
+  [q-learning] ep 21500  avg reward (last 500) =   302.1  eps=0.10  |Q|=471
+  [q-learning] ep 22000  avg reward (last 500) =   304.7  eps=0.08  |Q|=472
+  [q-learning] ep 22500  avg reward (last 500) =   302.1  eps=0.06  |Q|=472
+  [q-learning] ep 23000  avg reward (last 500) =   302.4  eps=0.05  |Q|=472
+  [q-learning] ep 23500  avg reward (last 500) =   305.3  eps=0.05  |Q|=472
+  [q-learning] ep 24000  avg reward (last 500) =   307.3  eps=0.05  |Q|=472
+  [q-learning] ep 24500  avg reward (last 500) =   306.1  eps=0.05  |Q|=472
+  [q-learning] ep 25000  avg reward (last 500) =   305.4  eps=0.05  |Q|=472
+  [q-learning] ep 25500  avg reward (last 500) =   301.7  eps=0.05  |Q|=472
+  [q-learning] ep 26000  avg reward (last 500) =   308.4  eps=0.05  |Q|=472
+  [q-learning] ep 26500  avg reward (last 500) =   301.2  eps=0.05  |Q|=473
+  [q-learning] ep 27000  avg reward (last 500) =   306.5  eps=0.05  |Q|=473
+  [q-learning] ep 27500  avg reward (last 500) =   300.4  eps=0.05  |Q|=473
+  [q-learning] ep 28000  avg reward (last 500) =   303.5  eps=0.05  |Q|=473
+  [q-learning] ep 28500  avg reward (last 500) =   301.3  eps=0.05  |Q|=473
+  [q-learning] ep 29000  avg reward (last 500) =   308.1  eps=0.05  |Q|=474
+  [q-learning] ep 29500  avg reward (last 500) =   302.3  eps=0.05  |Q|=474
+  [q-learning] ep 30000  avg reward (last 500) =   301.8  eps=0.05  |Q|=474
+
+policy                 reward        served     abandoned        avg_ct  patience_left
+random            291.30±4.86    21.26±0.37     0.14±0.04    20.12±0.26      0.51±0.01
+fixed-priority    309.80±5.44    22.02±0.40     0.03±0.02    17.94±0.22      0.57±0.01
+greedy            311.74±5.52    22.16±0.41     0.02±0.02    18.03±0.22      0.57±0.01
+q-learning        311.72±5.50    22.14±0.41     0.04±0.02    17.87±0.22      0.57±0.01
+
+paired reward differences (same seeds; mean diff ± 95% CI, z):
+       greedy - fixed-priority   +1.95 ±  0.84   z =  +4.5
+   q-learning - greedy           -0.02 ±  0.46   z =  -0.1
+   q-learning - fixed-priority   +1.92 ±  0.88   z =  +4.3
+
+=== level: medium (arrival_prob=0.14) ===
+training Q-learning ...
+  [q-learning] ep   500  avg reward (last 500) =   220.9  eps=0.98  |Q|=395
+  [q-learning] ep  1000  avg reward (last 500) =   226.4  eps=0.96  |Q|=423
+  [q-learning] ep  1500  avg reward (last 500) =   230.1  eps=0.94  |Q|=443
+  [q-learning] ep  2000  avg reward (last 500) =   238.7  eps=0.92  |Q|=461
+  [q-learning] ep  2500  avg reward (last 500) =   241.3  eps=0.90  |Q|=473
+  [q-learning] ep  3000  avg reward (last 500) =   249.0  eps=0.88  |Q|=476
+  [q-learning] ep  3500  avg reward (last 500) =   257.3  eps=0.85  |Q|=486
+  [q-learning] ep  4000  avg reward (last 500) =   260.3  eps=0.83  |Q|=494
+  [q-learning] ep  4500  avg reward (last 500) =   266.2  eps=0.81  |Q|=496
+  [q-learning] ep  5000  avg reward (last 500) =   270.0  eps=0.79  |Q|=499
+  [q-learning] ep  5500  avg reward (last 500) =   274.4  eps=0.77  |Q|=502
+  [q-learning] ep  6000  avg reward (last 500) =   280.8  eps=0.75  |Q|=504
+  [q-learning] ep  6500  avg reward (last 500) =   288.2  eps=0.73  |Q|=511
+  [q-learning] ep  7000  avg reward (last 500) =   289.3  eps=0.71  |Q|=514
+  [q-learning] ep  7500  avg reward (last 500) =   296.1  eps=0.69  |Q|=517
+  [q-learning] ep  8000  avg reward (last 500) =   299.4  eps=0.67  |Q|=517
+  [q-learning] ep  8500  avg reward (last 500) =   302.8  eps=0.65  |Q|=519
+  [q-learning] ep  9000  avg reward (last 500) =   310.6  eps=0.63  |Q|=522
+  [q-learning] ep  9500  avg reward (last 500) =   314.7  eps=0.60  |Q|=523
+  [q-learning] ep 10000  avg reward (last 500) =   315.8  eps=0.58  |Q|=526
+  [q-learning] ep 10500  avg reward (last 500) =   318.4  eps=0.56  |Q|=526
+  [q-learning] ep 11000  avg reward (last 500) =   323.0  eps=0.54  |Q|=526
+  [q-learning] ep 11500  avg reward (last 500) =   323.7  eps=0.52  |Q|=526
+  [q-learning] ep 12000  avg reward (last 500) =   330.3  eps=0.50  |Q|=526
+  [q-learning] ep 12500  avg reward (last 500) =   336.8  eps=0.48  |Q|=527
+  [q-learning] ep 13000  avg reward (last 500) =   339.8  eps=0.46  |Q|=528
+  [q-learning] ep 13500  avg reward (last 500) =   343.3  eps=0.44  |Q|=530
+  [q-learning] ep 14000  avg reward (last 500) =   347.0  eps=0.42  |Q|=530
+  [q-learning] ep 14500  avg reward (last 500) =   350.0  eps=0.40  |Q|=532
+  [q-learning] ep 15000  avg reward (last 500) =   352.0  eps=0.38  |Q|=532
+  [q-learning] ep 15500  avg reward (last 500) =   353.5  eps=0.35  |Q|=532
+  [q-learning] ep 16000  avg reward (last 500) =   357.3  eps=0.33  |Q|=532
+  [q-learning] ep 16500  avg reward (last 500) =   362.4  eps=0.31  |Q|=534
+  [q-learning] ep 17000  avg reward (last 500) =   364.2  eps=0.29  |Q|=534
+  [q-learning] ep 17500  avg reward (last 500) =   369.5  eps=0.27  |Q|=534
+  [q-learning] ep 18000  avg reward (last 500) =   369.5  eps=0.25  |Q|=534
+  [q-learning] ep 18500  avg reward (last 500) =   369.9  eps=0.23  |Q|=534
+  [q-learning] ep 19000  avg reward (last 500) =   370.9  eps=0.21  |Q|=534
+  [q-learning] ep 19500  avg reward (last 500) =   375.6  eps=0.19  |Q|=534
+  [q-learning] ep 20000  avg reward (last 500) =   381.1  eps=0.17  |Q|=534
+  [q-learning] ep 20500  avg reward (last 500) =   384.9  eps=0.15  |Q|=535
+  [q-learning] ep 21000  avg reward (last 500) =   385.8  eps=0.13  |Q|=535
+  [q-learning] ep 21500  avg reward (last 500) =   384.0  eps=0.10  |Q|=535
+  [q-learning] ep 22000  avg reward (last 500) =   388.5  eps=0.08  |Q|=535
+  [q-learning] ep 22500  avg reward (last 500) =   387.9  eps=0.06  |Q|=535
+  [q-learning] ep 23000  avg reward (last 500) =   395.7  eps=0.05  |Q|=535
+  [q-learning] ep 23500  avg reward (last 500) =   398.2  eps=0.05  |Q|=535
+  [q-learning] ep 24000  avg reward (last 500) =   399.1  eps=0.05  |Q|=535
+  [q-learning] ep 24500  avg reward (last 500) =   397.5  eps=0.05  |Q|=535
+  [q-learning] ep 25000  avg reward (last 500) =   400.2  eps=0.05  |Q|=535
+  [q-learning] ep 25500  avg reward (last 500) =   397.6  eps=0.05  |Q|=535
+  [q-learning] ep 26000  avg reward (last 500) =   398.4  eps=0.05  |Q|=535
+  [q-learning] ep 26500  avg reward (last 500) =   399.0  eps=0.05  |Q|=535
+  [q-learning] ep 27000  avg reward (last 500) =   397.4  eps=0.05  |Q|=535
+  [q-learning] ep 27500  avg reward (last 500) =   398.1  eps=0.05  |Q|=535
+  [q-learning] ep 28000  avg reward (last 500) =   397.9  eps=0.05  |Q|=536
+  [q-learning] ep 28500  avg reward (last 500) =   397.9  eps=0.05  |Q|=536
+  [q-learning] ep 29000  avg reward (last 500) =   399.4  eps=0.05  |Q|=536
+  [q-learning] ep 29500  avg reward (last 500) =   395.3  eps=0.05  |Q|=536
+  [q-learning] ep 30000  avg reward (last 500) =   398.3  eps=0.05  |Q|=536
+
+policy                 reward        served     abandoned        avg_ct  patience_left
+random            354.51±3.35    27.66±0.22     1.20±0.13    25.95±0.23      0.37±0.01
+fixed-priority    397.40±3.02    29.76±0.23     0.45±0.08    24.00±0.26      0.42±0.01
+greedy            403.81±2.87    30.30±0.22     0.39±0.07    24.42±0.26      0.41±0.01
+q-learning        401.36±2.79    30.16±0.22     0.37±0.07    24.58±0.26      0.41±0.01
+
+paired reward differences (same seeds; mean diff ± 95% CI, z):
+       greedy - fixed-priority   +6.42 ±  1.60   z =  +7.9
+   q-learning - greedy           -2.45 ±  1.10   z =  -4.4
+   q-learning - fixed-priority   +3.97 ±  1.50   z =  +5.2
+
+=== level: rush (arrival_prob=0.22) ===
+training Q-learning ...
+  [q-learning] ep   500  avg reward (last 500) =    68.8  eps=0.98  |Q|=419
+  [q-learning] ep  1000  avg reward (last 500) =    73.9  eps=0.96  |Q|=454
+  [q-learning] ep  1500  avg reward (last 500) =    78.7  eps=0.94  |Q|=465
+  [q-learning] ep  2000  avg reward (last 500) =    84.9  eps=0.92  |Q|=480
+  [q-learning] ep  2500  avg reward (last 500) =    91.2  eps=0.90  |Q|=491
+  [q-learning] ep  3000  avg reward (last 500) =    97.8  eps=0.88  |Q|=502
+  [q-learning] ep  3500  avg reward (last 500) =   101.7  eps=0.85  |Q|=505
+  [q-learning] ep  4000  avg reward (last 500) =   106.7  eps=0.83  |Q|=512
+  [q-learning] ep  4500  avg reward (last 500) =   117.3  eps=0.81  |Q|=517
+  [q-learning] ep  5000  avg reward (last 500) =   120.8  eps=0.79  |Q|=520
+  [q-learning] ep  5500  avg reward (last 500) =   130.6  eps=0.77  |Q|=525
+  [q-learning] ep  6000  avg reward (last 500) =   132.3  eps=0.75  |Q|=531
+  [q-learning] ep  6500  avg reward (last 500) =   143.8  eps=0.73  |Q|=532
+  [q-learning] ep  7000  avg reward (last 500) =   134.2  eps=0.71  |Q|=535
+  [q-learning] ep  7500  avg reward (last 500) =   149.4  eps=0.69  |Q|=539
+  [q-learning] ep  8000  avg reward (last 500) =   155.4  eps=0.67  |Q|=539
+  [q-learning] ep  8500  avg reward (last 500) =   159.0  eps=0.65  |Q|=542
+  [q-learning] ep  9000  avg reward (last 500) =   165.8  eps=0.63  |Q|=543
+  [q-learning] ep  9500  avg reward (last 500) =   172.1  eps=0.60  |Q|=544
+  [q-learning] ep 10000  avg reward (last 500) =   173.5  eps=0.58  |Q|=547
+  [q-learning] ep 10500  avg reward (last 500) =   184.1  eps=0.56  |Q|=549
+  [q-learning] ep 11000  avg reward (last 500) =   179.0  eps=0.54  |Q|=549
+  [q-learning] ep 11500  avg reward (last 500) =   171.5  eps=0.52  |Q|=552
+  [q-learning] ep 12000  avg reward (last 500) =   187.4  eps=0.50  |Q|=552
+  [q-learning] ep 12500  avg reward (last 500) =   207.0  eps=0.48  |Q|=554
+  [q-learning] ep 13000  avg reward (last 500) =   206.1  eps=0.46  |Q|=554
+  [q-learning] ep 13500  avg reward (last 500) =   208.1  eps=0.44  |Q|=554
+  [q-learning] ep 14000  avg reward (last 500) =   217.1  eps=0.42  |Q|=554
+  [q-learning] ep 14500  avg reward (last 500) =   227.7  eps=0.40  |Q|=554
+  [q-learning] ep 15000  avg reward (last 500) =   231.2  eps=0.38  |Q|=554
+  [q-learning] ep 15500  avg reward (last 500) =   227.8  eps=0.35  |Q|=554
+  [q-learning] ep 16000  avg reward (last 500) =   239.1  eps=0.33  |Q|=554
+  [q-learning] ep 16500  avg reward (last 500) =   244.4  eps=0.31  |Q|=554
+  [q-learning] ep 17000  avg reward (last 500) =   238.7  eps=0.29  |Q|=554
+  [q-learning] ep 17500  avg reward (last 500) =   254.3  eps=0.27  |Q|=556
+  [q-learning] ep 18000  avg reward (last 500) =   259.3  eps=0.25  |Q|=557
+  [q-learning] ep 18500  avg reward (last 500) =   264.0  eps=0.23  |Q|=557
+  [q-learning] ep 19000  avg reward (last 500) =   260.9  eps=0.21  |Q|=557
+  [q-learning] ep 19500  avg reward (last 500) =   268.1  eps=0.19  |Q|=557
+  [q-learning] ep 20000  avg reward (last 500) =   278.4  eps=0.17  |Q|=558
+  [q-learning] ep 20500  avg reward (last 500) =   284.1  eps=0.15  |Q|=559
+  [q-learning] ep 21000  avg reward (last 500) =   284.6  eps=0.13  |Q|=559
+  [q-learning] ep 21500  avg reward (last 500) =   287.9  eps=0.10  |Q|=559
+  [q-learning] ep 22000  avg reward (last 500) =   293.2  eps=0.08  |Q|=559
+  [q-learning] ep 22500  avg reward (last 500) =   289.2  eps=0.06  |Q|=559
+  [q-learning] ep 23000  avg reward (last 500) =   286.6  eps=0.05  |Q|=559
+  [q-learning] ep 23500  avg reward (last 500) =   294.2  eps=0.05  |Q|=559
+  [q-learning] ep 24000  avg reward (last 500) =   282.5  eps=0.05  |Q|=559
+  [q-learning] ep 24500  avg reward (last 500) =   281.1  eps=0.05  |Q|=559
+  [q-learning] ep 25000  avg reward (last 500) =   281.6  eps=0.05  |Q|=561
+  [q-learning] ep 25500  avg reward (last 500) =   289.8  eps=0.05  |Q|=561
+  [q-learning] ep 26000  avg reward (last 500) =   288.4  eps=0.05  |Q|=561
+  [q-learning] ep 26500  avg reward (last 500) =   286.2  eps=0.05  |Q|=561
+  [q-learning] ep 27000  avg reward (last 500) =   264.8  eps=0.05  |Q|=561
+  [q-learning] ep 27500  avg reward (last 500) =   283.5  eps=0.05  |Q|=561
+  [q-learning] ep 28000  avg reward (last 500) =   294.9  eps=0.05  |Q|=561
+  [q-learning] ep 28500  avg reward (last 500) =   294.4  eps=0.05  |Q|=561
+  [q-learning] ep 29000  avg reward (last 500) =   291.9  eps=0.05  |Q|=561
+  [q-learning] ep 29500  avg reward (last 500) =   293.5  eps=0.05  |Q|=561
+  [q-learning] ep 30000  avg reward (last 500) =   296.6  eps=0.05  |Q|=562
+
+policy                 reward        served     abandoned        avg_ct  patience_left
+random            241.58±4.36    25.40±0.19     8.55±0.25    26.21±0.15      0.23±0.00
+fixed-priority    302.48±3.40    28.47±0.14     6.46±0.21    25.73±0.14      0.25±0.00
+greedy            306.33±3.34    28.81±0.14     6.44±0.20    25.76±0.15      0.25±0.00
+q-learning        301.74±3.45    28.54±0.14     6.24±0.21    26.52±0.13      0.22±0.00
+
+paired reward differences (same seeds; mean diff ± 95% CI, z):
+       greedy - fixed-priority   +3.85 ±  2.59   z =  +2.9
+   q-learning - greedy           -4.58 ±  2.50   z =  -3.6
+   q-learning - fixed-priority   -0.74 ±  2.91   z =  -0.5
+
+=== level: hard (arrival_prob=0.18) ===
+training Q-learning ...
+  [q-learning] ep   500  avg reward (last 500) =  -106.2  eps=0.98  |Q|=133
+  [q-learning] ep  1000  avg reward (last 500) =  -106.7  eps=0.96  |Q|=142
+  [q-learning] ep  1500  avg reward (last 500) =  -107.3  eps=0.94  |Q|=149
+  [q-learning] ep  2000  avg reward (last 500) =  -106.3  eps=0.92  |Q|=154
+  [q-learning] ep  2500  avg reward (last 500) =  -102.9  eps=0.90  |Q|=162
+  [q-learning] ep  3000  avg reward (last 500) =  -101.1  eps=0.88  |Q|=165
+  [q-learning] ep  3500  avg reward (last 500) =   -99.6  eps=0.85  |Q|=168
+  [q-learning] ep  4000  avg reward (last 500) =  -101.3  eps=0.83  |Q|=169
+  [q-learning] ep  4500  avg reward (last 500) =  -100.0  eps=0.81  |Q|=170
+  [q-learning] ep  5000  avg reward (last 500) =   -98.5  eps=0.79  |Q|=176
+  [q-learning] ep  5500  avg reward (last 500) =   -96.2  eps=0.77  |Q|=177
+  [q-learning] ep  6000  avg reward (last 500) =   -93.3  eps=0.75  |Q|=180
+  [q-learning] ep  6500  avg reward (last 500) =   -93.8  eps=0.73  |Q|=182
+  [q-learning] ep  7000  avg reward (last 500) =   -96.2  eps=0.71  |Q|=184
+  [q-learning] ep  7500  avg reward (last 500) =   -90.8  eps=0.69  |Q|=186
+  [q-learning] ep  8000  avg reward (last 500) =   -93.9  eps=0.67  |Q|=187
+  [q-learning] ep  8500  avg reward (last 500) =   -91.9  eps=0.65  |Q|=189
+  [q-learning] ep  9000  avg reward (last 500) =   -89.6  eps=0.63  |Q|=191
+  [q-learning] ep  9500  avg reward (last 500) =   -88.0  eps=0.60  |Q|=193
+  [q-learning] ep 10000  avg reward (last 500) =   -98.4  eps=0.58  |Q|=197
+  [q-learning] ep 10500  avg reward (last 500) =   -87.6  eps=0.56  |Q|=199
+  [q-learning] ep 11000  avg reward (last 500) =   -92.9  eps=0.54  |Q|=199
+  [q-learning] ep 11500  avg reward (last 500) =   -94.5  eps=0.52  |Q|=200
+  [q-learning] ep 12000  avg reward (last 500) =   -90.4  eps=0.50  |Q|=202
+  [q-learning] ep 12500  avg reward (last 500) =  -105.8  eps=0.48  |Q|=203
+  [q-learning] ep 13000  avg reward (last 500) =   -86.4  eps=0.46  |Q|=203
+  [q-learning] ep 13500  avg reward (last 500) =   -86.2  eps=0.44  |Q|=204
+  [q-learning] ep 14000  avg reward (last 500) =  -122.1  eps=0.42  |Q|=206
+  [q-learning] ep 14500  avg reward (last 500) =  -102.0  eps=0.40  |Q|=207
+  [q-learning] ep 15000  avg reward (last 500) =  -123.2  eps=0.38  |Q|=212
+  [q-learning] ep 15500  avg reward (last 500) =  -105.3  eps=0.35  |Q|=213
+  [q-learning] ep 16000  avg reward (last 500) =   -87.4  eps=0.33  |Q|=213
+  [q-learning] ep 16500  avg reward (last 500) =   -79.2  eps=0.31  |Q|=213
+  [q-learning] ep 17000  avg reward (last 500) =  -101.9  eps=0.29  |Q|=213
+  [q-learning] ep 17500  avg reward (last 500) =  -130.0  eps=0.27  |Q|=213
+  [q-learning] ep 18000  avg reward (last 500) =  -124.0  eps=0.25  |Q|=213
+  [q-learning] ep 18500  avg reward (last 500) =  -155.4  eps=0.23  |Q|=214
+  [q-learning] ep 19000  avg reward (last 500) =  -148.3  eps=0.21  |Q|=216
+  [q-learning] ep 19500  avg reward (last 500) =  -106.2  eps=0.19  |Q|=216
+  [q-learning] ep 20000  avg reward (last 500) =   -74.0  eps=0.17  |Q|=216
+  [q-learning] ep 20500  avg reward (last 500) =   -73.2  eps=0.15  |Q|=216
+  [q-learning] ep 21000  avg reward (last 500) =  -179.1  eps=0.13  |Q|=216
+  [q-learning] ep 21500  avg reward (last 500) =  -204.6  eps=0.10  |Q|=217
+  [q-learning] ep 22000  avg reward (last 500) =  -155.4  eps=0.08  |Q|=218
+  [q-learning] ep 22500  avg reward (last 500) =  -231.4  eps=0.06  |Q|=218
+  [q-learning] ep 23000  avg reward (last 500) =  -234.3  eps=0.05  |Q|=218
+  [q-learning] ep 23500  avg reward (last 500) =  -236.3  eps=0.05  |Q|=218
+  [q-learning] ep 24000  avg reward (last 500) =  -238.8  eps=0.05  |Q|=218
+  [q-learning] ep 24500  avg reward (last 500) =  -239.1  eps=0.05  |Q|=218
+  [q-learning] ep 25000  avg reward (last 500) =  -243.4  eps=0.05  |Q|=218
+  [q-learning] ep 25500  avg reward (last 500) =  -234.5  eps=0.05  |Q|=218
+  [q-learning] ep 26000  avg reward (last 500) =  -242.0  eps=0.05  |Q|=218
+  [q-learning] ep 26500  avg reward (last 500) =  -239.3  eps=0.05  |Q|=218
+  [q-learning] ep 27000  avg reward (last 500) =  -237.0  eps=0.05  |Q|=218
+  [q-learning] ep 27500  avg reward (last 500) =  -241.0  eps=0.05  |Q|=218
+  [q-learning] ep 28000  avg reward (last 500) =  -242.5  eps=0.05  |Q|=218
+  [q-learning] ep 28500  avg reward (last 500) =  -242.1  eps=0.05  |Q|=218
+  [q-learning] ep 29000  avg reward (last 500) =  -243.7  eps=0.05  |Q|=218
+  [q-learning] ep 29500  avg reward (last 500) =  -238.7  eps=0.05  |Q|=219
+  [q-learning] ep 30000  avg reward (last 500) =  -243.9  eps=0.05  |Q|=219
+
+policy                 reward        served     abandoned        avg_ct  patience_left
+random            -45.08±5.00    10.22±0.20    18.97±0.30    27.32±0.21      0.20±0.01
+fixed-priority      5.35±5.56    12.74±0.23    16.97±0.31    27.19±0.20      0.20±0.00
+greedy              6.28±5.48    12.79±0.23    16.96±0.31    27.12±0.20      0.21±0.00
+q-learning       -255.53±1.78     0.00±0.00    27.25±0.20      nan± nan       nan± nan
+
+paired reward differences (same seeds; mean diff ± 95% CI, z):
+       greedy - fixed-priority   +0.92 ±  1.43   z =  +1.3
+   q-learning - greedy         -261.81 ±  4.86   z = -105.6
+   q-learning - fixed-priority -260.88 ±  4.88   z = -104.7
+
+wrote results/results.csv

@@ -1,0 +1,7 @@
+{
+  "_comment": "PLACEHOLDER IDs for sample_state.json only. Replace with real item IDs seen in the 'items' histogram of your own game.",
+  "ready_item_ids": [1001],
+  "clean_plate_ids": [2002],
+  "dirty_plate_ids": [3003],
+  "n_ovens": 2
+}

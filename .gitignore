@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv*/
+.venv/
+# compiled mod output and trained tables (regenerate with build.bat / run scripts)
+integration/mod/build/
+results/*.pkl
+# course handouts and your own proposal; add back if you want them public
+project.pdf
+Project Proposal CS4100 - Google Docs.pdf

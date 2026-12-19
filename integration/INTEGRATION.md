@@ -1,7 +1,9 @@
 # Putting the Sous Chef into real PlateUp!
 
 **Status (honest):** the mod source **compiles against the real game assemblies** (re-checked on Dec 11 after the game
-updated) but has **not been run inside PlateUp! yet**. Items marked *unverified* must be checked in your own game.
+updated), but it needs further in-game testing. When I tried it at the beginning of this week, it was not working. I suspect
+the issue is either an implementation mistake or that the mod is not reading the game's state properly. I plan to work on it
+over break, but I will not be able to finish it before break. Items marked *unverified* still need to be checked in-game.
 
 ## Architecture (low-risk design)
 
